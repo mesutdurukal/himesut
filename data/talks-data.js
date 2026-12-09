@@ -18,6 +18,7 @@ const talksData = [
     { title: "AB Testing", conference: "Hustef", country: "Hungary", date: "2026-10-06", topics: ["AB Testing"], recording: null, logo: "hustefLogo.png"},
     { title: "Flaky, Fragile and Forgotten", conference: "SoftCon", country: "Online", date: "2026-10-26", topics: ["Automation"], recording: null, logo: "softcon.png"},
     { title: "AB Testing", conference: "Testing United", country: "Denmark", date: "2026-11-23", topics: ["AB Testing"], recording: null, logo: "testingunited.jpg"},
+    { title: "Global Cultural reflections on Testing", conference: "Hands On", country: "Online", date: "2026-12-03", topics: ["Soft Skills, Communication"], recording: "https://www.youtube.com/live/gdia7Kh_oV0", logo: "handson.png"},
     
     // 2025
     { title: "Zen of Testing", conference: "TTF", country: "Japan", date: "2025-11-14", topics: ["Testing Philosophy"], recording: null, logo: "ttf.png" },
