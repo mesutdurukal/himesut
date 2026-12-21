@@ -89,5 +89,7 @@ const locations = [
     { coords: [35.2328, 139.1064], image: 'hakone2026.jpg', title: 'Hakone, Japan - 09.11.2026' },
     { coords: [50.9306, 5.3328], image: 'hasselt.jpg', title: 'Hasselt, Belgium - 22.11.2026' },
     { coords: [50.7753, 6.0839], image: 'aachen.jpg', title: 'Aachen, Germany - 05.12.2026' },
-    { coords: [50.6292, 3.0573], image: 'lille2.jpg', title: 'Lille, France - 12.12.2026' }
+    { coords: [50.6292, 3.0573], image: 'lille2.jpg', title: 'Lille, France - 12.12.2026' },
+    { coords: [51.0543, 3.7174], image: 'ghent.jpg', title: 'Ghent, Belgium - 19.12.2026' },
+    { coords: [52.09076253108829, 5.121490186187314], image: 'utrecht2.jpg', title: 'Utrecht, Netherlands - 20.12.2026' }
 ];
