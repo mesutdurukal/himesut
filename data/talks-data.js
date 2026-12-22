@@ -2,7 +2,11 @@
 // logo field should match the image filename in img/conferences/
 const talksData = [
     // Upcoming (set upcoming: true for conferences not yet confirmed with details)    
-
+    // 2027
+    { title: "39 Rules and an Agent", conference: "AI Coding Summit", country: "Online", date: "2027-04-16", topics: ["Code Review,Automation,AI in Testing"], recording: null, logo: "a4q.png", upcoming: true},
+    { title: "Orchestrating the Full Test Pyramid with AI", conference: "UCAAT", country: "Serbia", date: "2027-04-20", topics: ["Automation,AI in Testing"], recording: null, logo: "ucaatLogo.jpg", upcoming: true},
+    { title: "Selenium to Playwright", conference: "The Enterprise JavaScript Conference", country: "Germany", date: "2027-06-09", topics: ["Automation,Selenium,Playwright"], recording: null, logo: "enterjs.png", upcoming: true},
+    
     // 2026
     { title: "Mutation Testing", conference: "Taqelah", country: "Online", date: "2026-02-28", topics: ["Mutation,Automation"], recording: "https://youtu.be/3cjaNi1eQmE", logo: "taqelah.png"},
     { title: "Future of Testing: ML in Test", conference: "BrowserStack", country: "Online", date: "2026-04-01", topics: ["AI/ML"], recording: "https://youtu.be/OTXRv9ncMfs", logo: "browserStack.png" },
