@@ -91,5 +91,9 @@ const locations = [
     { coords: [50.7753, 6.0839], image: 'aachen.jpg', title: 'Aachen, Germany - 05.12.2026' },
     { coords: [50.6292, 3.0573], image: 'lille2.jpg', title: 'Lille, France - 12.12.2026' },
     { coords: [51.0543, 3.7174], image: 'ghent.jpg', title: 'Ghent, Belgium - 19.12.2026' },
-    { coords: [52.09076253108829, 5.121490186187314], image: 'utrecht2.jpg', title: 'Utrecht, Netherlands - 20.12.2026' }
+    { coords: [52.09076253108829, 5.121490186187314], image: 'utrecht2.jpg', title: 'Utrecht, Netherlands - 20.12.2026' },
+    { coords: [50.3527, 5.4563], image: 'durbuy.jpg', title: 'Durbuy, Belgium - 25.12.2026' },
+    { coords: [50.8586, 5.8318], image: 'valkenburg.jpg', title: 'Valkenburg, Netherlands - 26.12.2026' },
+    { coords: [50.8514, 5.6910], image: 'maastricht.jpg', title: 'Maastricht, Netherlands - 26.12.2026' },
+    { coords: [50.5552, 6.2400], image: 'monschau.jpg', title: 'Monschau, Germany - 27.12.2026' }
 ];
