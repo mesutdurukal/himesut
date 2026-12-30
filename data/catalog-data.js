@@ -283,6 +283,23 @@ const DATA = {
             url: "https://youtu.be/uI9vGf1I3mc"
         }
     ],
+    "Cost of QA: Is it worth investing in?": [
+        {
+            title: "Leading Cost-Cutting Initiatives by Improving Quality",
+            speakers: ["Vitaly Sharovatov"],
+            event: "HUSTEF",
+            city: "Budapest, Hungary",
+            year: 2026,
+            url: "https://youtu.be/0Cn5NEDIXzA"
+        }, {
+            title: "Cost of Quality: Where QA Ethics Meets Economics",
+            speakers: ["Vitaly Sharovatov"],
+            event: "Istanbul Software Testing Conference",
+            city: "Istanbul, Turkey",
+            year: 2026,
+            url: "https://youtu.be/C3qrM6YBiWg"
+        }
+    ],
     "UI/UX": [
         {
             title: "The Chips and Pickle Story: What's Really Behind Infamous, Historic UI Failures?",
