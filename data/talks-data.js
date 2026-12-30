@@ -19,7 +19,7 @@ const talksData = [
     { title: "Global Cultural reflections on Testing", conference: "DWX 2026", country: "Germany", date: "2026-07-02", topics: ["Soft Skills, Communication"], recording: null, logo: "dwx.png"},
     { title: "Flaky, Fragile and Forgotten", conference: "TestMu", country: "Online", date: "2026-08-19", topics: ["Automation"], recording: "https://youtu.be/AmOkFaEGS8Q", logo: "testmu.jpg"},
     { title: "Global Cultural reflections on Testing", conference: "Javazone", country: "Norway", date: "2026-09-02", topics: ["Soft Skills, Communication"], recording: "https://vimeo.com/1223417266", logo: "javazone.png"},
-    { title: "AB Testing", conference: "Hustef", country: "Hungary", date: "2026-10-06", topics: ["AB Testing"], recording: null, logo: "hustefLogo.png"},
+    { title: "AB Testing", conference: "Hustef", country: "Hungary", date: "2026-10-06", topics: ["AB Testing"], recording: "https://youtu.be/Q6FrLvP-QuI", logo: "hustefLogo.png"},
     { title: "Flaky, Fragile and Forgotten", conference: "SoftCon", country: "Online", date: "2026-10-26", topics: ["Automation"], recording: null, logo: "softcon.png"},
     { title: "AB Testing", conference: "Testing United", country: "Denmark", date: "2026-11-23", topics: ["AB Testing"], recording: null, logo: "testingunited.jpg"},
     { title: "Global Cultural reflections on Testing", conference: "Hands On", country: "Online", date: "2026-12-03", topics: ["Soft Skills, Communication"], recording: "https://www.youtube.com/live/gdia7Kh_oV0", logo: "handson.png"},
